@@ -2,7 +2,7 @@
 layout: page
 title: Concentrating Solar Power Plants, a SolarPACES Benchmark
 description: Parabolic trough vs. linear Fresnel across 78 plants, cost and land-use indicators (2026)
-importance: 4
+importance: 5
 category: technical reports
 ---
 
