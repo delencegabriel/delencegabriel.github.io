@@ -1,7 +1,7 @@
 ---
 layout: page
 title: MoH-ParT
-description: Sparse mixture-of-heads transformer for jet tagging at the LHC (2026)
+description: Sparse Mixture-of-Heads Transformers for Robust and Efficient Jet Tagging (2026)
 importance: 1
 category: research
 ---
