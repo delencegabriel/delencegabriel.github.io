@@ -13,7 +13,7 @@ profile:
     <p>University of Puerto Rico at Mayagüez</p>
     <p>Mayagüez, Puerto Rico</p>
 
-selected_papers: false
+selected_papers: true
 social: true
 
 announcements:
