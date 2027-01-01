@@ -6,8 +6,10 @@ importance: 1
 category: research
 ---
 
-A sparse mixture-of-heads particle transformer for jet flavour tagging, developed as part of my doctoral research at the University of Puerto Rico at Mayagüez with the CMS collaboration.
+Jet tagging at the Large Hadron Collider requires models that deliver high classification accuracy under strict latency and computational constraints. MoH-ParT, the Mixture-of-Heads Particle Transformer, extends the Particle Transformer architecture by dynamically activating a sparse subset of attention heads per input, reducing theoretical attention FLOPs by up to 75% while preserving ROC AUC comparable to the dense baseline.
 
-The model routes attention heads sparsely across particle constituents, reducing computational cost while preserving discrimination performance. It was evaluated on the JetClass dataset and published in the *Journal of Instrumentation* in November 2026.
+It was evaluated across four benchmark jet-tagging datasets: Quark-Gluon, TopLandscape, JetNet, and JetClass. Analysis of expert usage reveals an emergent partitioning of physical regimes without explicit supervision, aligning with known jet substructure characteristics.
+
+Developed as part of my doctoral research at the University of Puerto Rico at Mayagüez with the CMS collaboration, and published in the *Journal of Instrumentation* in November 2026.
 
 **Publication:** [doi:10.1088/1748-0221/21/11/P11017](https://doi.org/10.1088/1748-0221/21/11/P11017)
