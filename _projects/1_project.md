@@ -10,6 +10,6 @@ Jet tagging at the Large Hadron Collider requires models that deliver high class
 
 It was evaluated across four benchmark jet-tagging datasets: Quark-Gluon, TopLandscape, JetNet, and JetClass. Analysis of expert usage reveals an emergent partitioning of physical regimes without explicit supervision, aligning with known jet substructure characteristics.
 
-Developed as part of my doctoral research at the University of Puerto Rico at Mayagüez with the CMS collaboration, and published in the *Journal of Instrumentation* in November 2026.
+Developed as part of my doctoral research at the University of Puerto Rico at Mayagüez, and published in the *Journal of Instrumentation* in November 2026.
 
 **Publication:** [doi:10.1088/1748-0221/21/11/P11017](https://doi.org/10.1088/1748-0221/21/11/P11017)
