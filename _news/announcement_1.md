@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper **"MoH-ParT: Sparse Mixture-of-Heads Particle Transformer for Jet Tagging"** was published in the *Journal of Instrumentation*. [doi:10.1088/1748-0221/21/11/P11017](https://doi.org/10.1088/1748-0221/21/11/P11017)
+Our paper **"MoH-ParT: Sparse Mixture-of-Heads Particle Transformer for Jet Tagging"** was published in the *Journal of Instrumentation*. [doi:10.1088/1748-0221/21/11/P11039](https://doi.org/10.1088/1748-0221/21/11/P11039)
