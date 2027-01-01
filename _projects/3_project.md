@@ -8,6 +8,6 @@ category: research
 
 Master's thesis research on the sizing and operation of photovoltaic-plus-battery energy storage systems (PV-BESS) for critical facilities in Caguas, Puerto Rico.
 
-The work evaluated technical and economic feasibility under Puerto Rico's grid reliability conditions, including resilience during extended outages. A related systematic review is available on Zenodo.
+The work evaluated technical and economic feasibility under Puerto Rico's grid reliability conditions, including resilience during extended outages.
 
-**Review:** [doi:10.5281/zenodo.17729365](https://doi.org/10.5281/zenodo.17729365)
+A related conference paper was accepted at an IEEE conference but was not presented or published.
