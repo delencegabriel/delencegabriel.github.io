@@ -6,7 +6,7 @@ subtitle: PhD Student in Electrical Engineering, UPRM. Edge-AI for resilient mic
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: Delence_Gabriel.png
   image_circular: false
   more_info: >
     <p>Artificial Intelligence Imaging Group (AIIG)</p>
