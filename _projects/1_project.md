@@ -12,4 +12,4 @@ It was evaluated across four benchmark jet-tagging datasets: Quark-Gluon, TopLan
 
 Developed as part of my doctoral research with the Artificial Intelligence Imaging Group (AIIG) at the University of Puerto Rico at Mayagüez, and published in the *Journal of Instrumentation* in November 2026.
 
-**Publication:** [doi:10.1088/1748-0221/21/11/P11017](https://doi.org/10.1088/1748-0221/21/11/P11039)
+**Publication:** [doi:10.1088/1748-0221/21/11/P11039](https://doi.org/10.1088/1748-0221/21/11/P11039)
