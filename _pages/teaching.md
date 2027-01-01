@@ -2,14 +2,17 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
+description: Teaching experience in electrical systems, industrial automation, and sustainable energy.
 nav: true
 nav_order: 6
-calendar: true
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+## Lecturer, Ana G. Méndez University
+*May 2025 - December 2025*
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+Taught industrial automation, electrical systems, and sustainable energy. Supervised laboratories and mentored student STEM projects.
 
-{% include courses.liquid %}
+## Graduate Teaching Assistant, Ana G. Méndez University
+*August 2023 - May 2025*
+
+Supported instruction and laboratory sessions in electrical systems and sustainable energy.
