@@ -9,8 +9,7 @@ profile:
   image: Delence_Gabriel.png
   image_circular: false
   more_info: >
-    <p>Artificial Intelligence Imaging Group (AIIG)</p>
-    <p>University of Puerto Rico at Mayagüez</p>
+    <p>AIIG, UPRM</p>
     <p>Mayagüez, Puerto Rico</p>
 
 selected_papers: true
