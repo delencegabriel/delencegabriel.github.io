@@ -2,7 +2,7 @@
 layout: page
 title: Wind Resource and Small Turbine Yield in Cabo Rojo
 description: One year of hourly data, Bornay Inclin 6000 vs. 6 kW PV (2026)
-importance: 5
+importance: 6
 category: technical reports
 ---
 
