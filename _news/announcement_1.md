@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2015-10-22 15:59:00-0400
+date: 2026-11-27
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement.
+Our paper **"MoH-ParT: Sparse Mixture-of-Heads Particle Transformer for Jet Tagging"** was published in the *Journal of Instrumentation*. [doi:10.1088/1748-0221/21/11/P11017](https://doi.org/10.1088/1748-0221/21/11/P11017)
