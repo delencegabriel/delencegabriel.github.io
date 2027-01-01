@@ -7,3 +7,7 @@ github_username: delencegabriel # your GitHub username
 linkedin_username: delence-gabriel-64734573 # your LinkedIn username
 scholar_userid: MChM3GUAAAAJ # your Google Scholar ID
 orcid_id: 0009-0006-8836-7334 # your ORCID ID
+custom_social:
+  logo: https://about.zenodo.org/static/img/logos/zenodo-gradient-round.svg
+  title: Zenodo
+  url: https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Gabriel%2C%20Delence%22
